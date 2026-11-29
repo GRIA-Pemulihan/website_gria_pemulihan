@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "timezone": "Asia/Makassar",
   "provider": "Wikimedia Commons",
-  "category": "Draped Easter Crosses",
+  "category": "Quality images of landscapes",
   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Benediktbeuern_Marienkirche_Innen.JPG/1280px-Benediktbeuern_Marienkirche_Innen.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Benediktbeuern Marienkirche Innen.JPG",
-    "author": "Rudolph Buch",
-    "license": "Public domain",
-    "license_url": "",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Benediktbeuern_Marienkirche_Innen.JPG",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/2011_Dubrownik%2C_Widok_na_morze_z_tarasu_widokowego_%2801%29.jpg/1280px-2011_Dubrownik%2C_Widok_na_morze_z_tarasu_widokowego_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "2011 Dubrownik, Widok na morze z tarasu widokowego (01).jpg",
+    "author": "Marcin Konsek",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:2011_Dubrownik,_Widok_na_morze_z_tarasu_widokowego_(01).jpg",
     "provider": "Wikimedia Commons",
-    "category": "Draped Easter Crosses",
-    "width": 3872,
-    "height": 2592
+    "category": "Quality images of landscapes",
+    "width": 4522,
+    "height": 3014
   }
 }
