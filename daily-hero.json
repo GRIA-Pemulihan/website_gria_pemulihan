@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "timezone": "Asia/Makassar",
   "provider": "Wikimedia Commons",
-  "category": "Christian crosses with flowers",
+  "category": "Quality images of mountains",
   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Easter_decoration_at_the_entrance_to_Christ_Church%2C_New_Mill_-_geograph.org.uk_-_7739272.jpg/1280px-Easter_decoration_at_the_entrance_to_Christ_Church%2C_New_Mill_-_geograph.org.uk_-_7739272.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Easter decoration at the entrance to Christ Church, New Mill - geograph.org.uk - 7739272.jpg",
-    "author": "Humphrey Bolton",
-    "license": "CC BY-SA 2.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Easter_decoration_at_the_entrance_to_Christ_Church,_New_Mill_-_geograph.org.uk_-_7739272.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Blue_Lagoon_with_%C3%9Eorbj%C3%B6rn%2C_Iceland%2C_20230430_1626_3692.jpg/1280px-Blue_Lagoon_with_%C3%9Eorbj%C3%B6rn%2C_Iceland%2C_20230430_1626_3692.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "Blue Lagoon with Þorbjörn, Iceland, 20230430 1626 3692.jpg",
+    "author": "Jakub Hałun",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Blue_Lagoon_with_%C3%9Eorbj%C3%B6rn,_Iceland,_20230430_1626_3692.jpg",
     "provider": "Wikimedia Commons",
-    "category": "Christian crosses with flowers",
-    "width": 2048,
-    "height": 1536
+    "category": "Quality images of mountains",
+    "width": 5016,
+    "height": 3348
   }
 }
