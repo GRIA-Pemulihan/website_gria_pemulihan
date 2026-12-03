@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "date": "2026-12-02",
+  "date": "2026-12-04",
   "timezone": "Asia/Makassar",
   "provider": "Wikimedia Commons",
-  "category": "Quality images of mountains",
+  "category": "Quality images of landscapes",
   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Blue_Lagoon_with_%C3%9Eorbj%C3%B6rn%2C_Iceland%2C_20230430_1626_3692.jpg/1280px-Blue_Lagoon_with_%C3%9Eorbj%C3%B6rn%2C_Iceland%2C_20230430_1626_3692.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Blue Lagoon with Þorbjörn, Iceland, 20230430 1626 3692.jpg",
-    "author": "Jakub Hałun",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/2014_Nowy_Aton%2C_Widok_z_Twierdzy_Anakopia_%2807%29.jpg/1280px-2014_Nowy_Aton%2C_Widok_z_Twierdzy_Anakopia_%2807%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "2014 Nowy Aton, Widok z Twierdzy Anakopia (07).jpg",
+    "author": "Hons084",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Blue_Lagoon_with_%C3%9Eorbj%C3%B6rn,_Iceland,_20230430_1626_3692.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:2014_Nowy_Aton,_Widok_z_Twierdzy_Anakopia_(07).jpg",
     "provider": "Wikimedia Commons",
-    "category": "Quality images of mountains",
-    "width": 5016,
-    "height": 3348
+    "category": "Quality images of landscapes",
+    "width": 4122,
+    "height": 2751
   }
 }
