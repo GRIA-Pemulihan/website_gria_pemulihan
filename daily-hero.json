@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "timezone": "Asia/Makassar",
   "provider": "Wikimedia Commons",
-  "category": "Quality images of landscapes",
+  "category": "Quality images of sunsets",
   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/2014_Nowy_Aton%2C_Widok_z_Twierdzy_Anakopia_%2807%29.jpg/1280px-2014_Nowy_Aton%2C_Widok_z_Twierdzy_Anakopia_%2807%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "2014 Nowy Aton, Widok z Twierdzy Anakopia (07).jpg",
-    "author": "Hons084",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source_page": "https://commons.wikimedia.org/wiki/File:2014_Nowy_Aton,_Widok_z_Twierdzy_Anakopia_(07).jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2012-09-04_%D0%A7%D0%B5%D1%80%D0%BD%D0%BE%D0%BC%D0%BE%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%B2%D0%BE%D0%B4%D0%B0._%D0%A1%D0%B5%D0%B2%D0%B0%D1%81%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C_%281%29.jpg/1280px-2012-09-04_%D0%A7%D0%B5%D1%80%D0%BD%D0%BE%D0%BC%D0%BE%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%B2%D0%BE%D0%B4%D0%B0._%D0%A1%D0%B5%D0%B2%D0%B0%D1%81%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "2012-09-04 Черноморская вода. Севастополь (1).jpg",
+    "author": "This photography was created by Artem Topchiy (user Art-top ). Other photos see here This photograph was taken with a Canon PowerShot SX40 IS",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:2012-09-04_%D0%A7%D0%B5%D1%80%D0%BD%D0%BE%D0%BC%D0%BE%D1%80%D1%81%D0%BA%D0%B0%D1%8F_%D0%B2%D0%BE%D0%B4%D0%B0._%D0%A1%D0%B5%D0%B2%D0%B0%D1%81%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C_(1).jpg",
     "provider": "Wikimedia Commons",
-    "category": "Quality images of landscapes",
-    "width": 4122,
-    "height": 2751
+    "category": "Quality images of sunsets",
+    "width": 4000,
+    "height": 3000
   }
 }
