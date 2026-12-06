@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "timezone": "Asia/Makassar",
   "provider": "Wikimedia Commons",
-  "category": "Draped Easter Crosses",
+  "category": "Quality images of landscapes",
   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Bendern_Fastentuch.jpg/1280px-Bendern_Fastentuch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Bendern Fastentuch.jpg",
-    "author": "Plutowiki",
-    "license": "CC0",
-    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Bendern_Fastentuch.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Arromanches_plage.jpg/1280px-Arromanches_plage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "Arromanches plage.jpg",
+    "author": "Myrabella",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Arromanches_plage.jpg",
     "provider": "Wikimedia Commons",
-    "category": "Draped Easter Crosses",
-    "width": 3264,
-    "height": 2448
+    "category": "Quality images of landscapes",
+    "width": 4248,
+    "height": 2700
   }
 }
