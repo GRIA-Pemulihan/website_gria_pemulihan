@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "timezone": "Asia/Makassar",
   "provider": "Wikimedia Commons",
-  "category": "Quality images of mountains",
+  "category": "Featured pictures of sunsets",
   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Abudelauri_valley_under_clouds%2C_early_summer%2C_Georgia.jpg/1280px-Abudelauri_valley_under_clouds%2C_early_summer%2C_Georgia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Abudelauri valley under clouds, early summer, Georgia.jpg",
-    "author": "Vyacheslav Argenberg",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Abudelauri_valley_under_clouds,_early_summer,_Georgia.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Colorful_sky_with_orange_and_pink_clouds_reflecting_in_the_water_of_a_paddy_field_at_dusk_in_Don_Det_Laos.jpg/1280px-Colorful_sky_with_orange_and_pink_clouds_reflecting_in_the_water_of_a_paddy_field_at_dusk_in_Don_Det_Laos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "Colorful sky with orange and pink clouds reflecting in the water of a paddy field at dusk in Don Det Laos.jpg",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Colorful_sky_with_orange_and_pink_clouds_reflecting_in_the_water_of_a_paddy_field_at_dusk_in_Don_Det_Laos.jpg",
     "provider": "Wikimedia Commons",
-    "category": "Quality images of mountains",
-    "width": 4912,
-    "height": 3264
+    "category": "Featured pictures of sunsets",
+    "width": 6290,
+    "height": 3931
   }
 }
