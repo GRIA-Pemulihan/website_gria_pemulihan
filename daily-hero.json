@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "timezone": "Asia/Makassar",
   "provider": "Wikimedia Commons",
-  "category": "Featured pictures of sunsets",
+  "category": "Quality images of landscapes",
   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Colorful_sky_with_orange_and_pink_clouds_reflecting_in_the_water_of_a_paddy_field_at_dusk_in_Don_Det_Laos.jpg/1280px-Colorful_sky_with_orange_and_pink_clouds_reflecting_in_the_water_of_a_paddy_field_at_dusk_in_Don_Det_Laos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Colorful sky with orange and pink clouds reflecting in the water of a paddy field at dusk in Don Det Laos.jpg",
-    "author": "Basile Morin",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/2014_Reliktowy_Park_Narodowy_Rica%2C_Widok_na_jezioro_Rica_od_strony_po%C5%82udniowo-zachodniej_%2810%29.jpg/1280px-2014_Reliktowy_Park_Narodowy_Rica%2C_Widok_na_jezioro_Rica_od_strony_po%C5%82udniowo-zachodniej_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "2014 Reliktowy Park Narodowy Rica, Widok na jezioro Rica od strony południowo-zachodniej (10).jpg",
+    "author": "Hons084",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Colorful_sky_with_orange_and_pink_clouds_reflecting_in_the_water_of_a_paddy_field_at_dusk_in_Don_Det_Laos.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:2014_Reliktowy_Park_Narodowy_Rica,_Widok_na_jezioro_Rica_od_strony_po%C5%82udniowo-zachodniej_(10).jpg",
     "provider": "Wikimedia Commons",
-    "category": "Featured pictures of sunsets",
-    "width": 6290,
-    "height": 3931
+    "category": "Quality images of landscapes",
+    "width": 4354,
+    "height": 2899
   }
 }
