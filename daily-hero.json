@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "timezone": "Asia/Makassar",
   "provider": "Wikimedia Commons",
-  "category": "Quality images of landscapes",
+  "category": "Quality images of sunsets",
   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/2014_Reliktowy_Park_Narodowy_Rica%2C_Widok_na_jezioro_Rica_od_strony_po%C5%82udniowo-zachodniej_%2810%29.jpg/1280px-2014_Reliktowy_Park_Narodowy_Rica%2C_Widok_na_jezioro_Rica_od_strony_po%C5%82udniowo-zachodniej_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "2014 Reliktowy Park Narodowy Rica, Widok na jezioro Rica od strony południowo-zachodniej (10).jpg",
-    "author": "Hons084",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/2016_Hotel_e_costa_de_Funchal._Madeira._Portugal-117.jpg/1280px-2016_Hotel_e_costa_de_Funchal._Madeira._Portugal-117.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "2016 Hotel e costa de Funchal. Madeira. Portugal-117.jpg",
+    "author": "Luis Miguel Bugallo Sánchez (Lmbuga)",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source_page": "https://commons.wikimedia.org/wiki/File:2014_Reliktowy_Park_Narodowy_Rica,_Widok_na_jezioro_Rica_od_strony_po%C5%82udniowo-zachodniej_(10).jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:2016_Hotel_e_costa_de_Funchal._Madeira._Portugal-117.jpg",
     "provider": "Wikimedia Commons",
-    "category": "Quality images of landscapes",
-    "width": 4354,
-    "height": 2899
+    "category": "Quality images of sunsets",
+    "width": 5347,
+    "height": 3565
   }
 }
