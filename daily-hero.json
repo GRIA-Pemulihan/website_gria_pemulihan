@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "timezone": "Asia/Makassar",
   "provider": "Wikimedia Commons",
-  "category": "Quality images of sunsets",
+  "category": "Draped Easter Crosses",
   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/2016_Hotel_e_costa_de_Funchal._Madeira._Portugal-117.jpg/1280px-2016_Hotel_e_costa_de_Funchal._Madeira._Portugal-117.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "2016 Hotel e costa de Funchal. Madeira. Portugal-117.jpg",
-    "author": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Hofkirche_zu_unserer_Lieben_Frau_Neumarkt_Oberpfalz_143.jpg/1280px-Hofkirche_zu_unserer_Lieben_Frau_Neumarkt_Oberpfalz_143.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "Hofkirche zu unserer Lieben Frau Neumarkt Oberpfalz 143.jpg",
+    "author": "DALIBRI",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source_page": "https://commons.wikimedia.org/wiki/File:2016_Hotel_e_costa_de_Funchal._Madeira._Portugal-117.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Hofkirche_zu_unserer_Lieben_Frau_Neumarkt_Oberpfalz_143.jpg",
     "provider": "Wikimedia Commons",
-    "category": "Quality images of sunsets",
-    "width": 5347,
-    "height": 3565
+    "category": "Draped Easter Crosses",
+    "width": 6000,
+    "height": 4000
   }
 }
