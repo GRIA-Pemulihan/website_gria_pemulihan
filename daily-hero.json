@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "timezone": "Asia/Makassar",
   "provider": "Wikimedia Commons",
-  "category": "Draped Easter Crosses",
+  "category": "Quality images of landscapes",
   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Hofkirche_zu_unserer_Lieben_Frau_Neumarkt_Oberpfalz_143.jpg/1280px-Hofkirche_zu_unserer_Lieben_Frau_Neumarkt_Oberpfalz_143.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Hofkirche zu unserer Lieben Frau Neumarkt Oberpfalz 143.jpg",
-    "author": "DALIBRI",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/2014_Gagra%2C_Pla%C5%BCa_%2801%29.jpg/1280px-2014_Gagra%2C_Pla%C5%BCa_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "2014 Gagra, Plaża (01).jpg",
+    "author": "Hons084",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Hofkirche_zu_unserer_Lieben_Frau_Neumarkt_Oberpfalz_143.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:2014_Gagra,_Pla%C5%BCa_(01).jpg",
     "provider": "Wikimedia Commons",
-    "category": "Draped Easter Crosses",
-    "width": 6000,
-    "height": 4000
+    "category": "Quality images of landscapes",
+    "width": 4691,
+    "height": 2639
   }
 }
