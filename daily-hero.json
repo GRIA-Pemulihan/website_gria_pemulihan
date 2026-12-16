@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "timezone": "Asia/Makassar",
   "provider": "Wikimedia Commons",
-  "category": "Quality images of mountains",
+  "category": "Featured pictures of sunsets",
   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/20210619_Sylvensteinspeicher_02.jpg/1280px-20210619_Sylvensteinspeicher_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "20210619 Sylvensteinspeicher 02.jpg",
-    "author": "Flocci Nivis",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
-    "source_page": "https://commons.wikimedia.org/wiki/File:20210619_Sylvensteinspeicher_02.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/D%C3%BClmen%2C_Dernekamp%2C_Mini_Hatch_Cooper_--_2018_--_1545-51.jpg/1280px-D%C3%BClmen%2C_Dernekamp%2C_Mini_Hatch_Cooper_--_2018_--_1545-51.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "Dülmen, Dernekamp, Mini Hatch Cooper -- 2018 -- 1545-51.jpg",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Dernekamp,_Mini_Hatch_Cooper_--_2018_--_1545-51.jpg",
     "provider": "Wikimedia Commons",
-    "category": "Quality images of mountains",
-    "width": 5420,
-    "height": 3618
+    "category": "Featured pictures of sunsets",
+    "width": 6719,
+    "height": 4479
   }
 }
