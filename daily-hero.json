@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "timezone": "Asia/Makassar",
   "provider": "Wikimedia Commons",
-  "category": "Featured pictures of sunsets",
+  "category": "Quality images of landscapes",
   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/D%C3%BClmen%2C_Dernekamp%2C_Mini_Hatch_Cooper_--_2018_--_1545-51.jpg/1280px-D%C3%BClmen%2C_Dernekamp%2C_Mini_Hatch_Cooper_--_2018_--_1545-51.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Dülmen, Dernekamp, Mini Hatch Cooper -- 2018 -- 1545-51.jpg",
-    "author": "Dietmar Rabich",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/2017_Kamienio%C5%82om_Romanowo_6.jpg/1280px-2017_Kamienio%C5%82om_Romanowo_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "2017 Kamieniołom Romanowo 6.jpg",
+    "author": "Jacek Halicki",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source_page": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Dernekamp,_Mini_Hatch_Cooper_--_2018_--_1545-51.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:2017_Kamienio%C5%82om_Romanowo_6.jpg",
     "provider": "Wikimedia Commons",
-    "category": "Featured pictures of sunsets",
-    "width": 6719,
-    "height": 4479
+    "category": "Quality images of landscapes",
+    "width": 4714,
+    "height": 2972
   }
 }
