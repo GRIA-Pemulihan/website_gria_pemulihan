@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "timezone": "Asia/Makassar",
   "provider": "Wikimedia Commons",
-  "category": "Draped Easter Crosses",
+  "category": "Quality images of landscapes",
   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Kath._Filialkirche_Hl.Bartholom%C3%A4us_-_Hauptaltar_mit_aufw%C3%A4ndiger_Wandmalerei_und_verh%C3%BClltem_Altarbereich_mit_dem_Fastentuch.jpg/1280px-Kath._Filialkirche_Hl.Bartholom%C3%A4us_-_Hauptaltar_mit_aufw%C3%A4ndiger_Wandmalerei_und_verh%C3%BClltem_Altarbereich_mit_dem_Fastentuch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Kath. Filialkirche Hl.Bartholomäus - Hauptaltar mit aufwändiger Wandmalerei und verhülltem Altarbereich mit dem Fastentuch.jpg",
-    "author": "Naturpuur",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/2014_Prowincja_Sjunik%2C_Krajobraz_widziany_z_drogi_M2_pomi%C4%99dzy_Goris_a_Szaki_%2808%29.jpg/1280px-2014_Prowincja_Sjunik%2C_Krajobraz_widziany_z_drogi_M2_pomi%C4%99dzy_Goris_a_Szaki_%2808%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "2014 Prowincja Sjunik, Krajobraz widziany z drogi M2 pomiędzy Goris a Szaki (08).jpg",
+    "author": "Marcin Konsek",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Kath._Filialkirche_Hl.Bartholom%C3%A4us_-_Hauptaltar_mit_aufw%C3%A4ndiger_Wandmalerei_und_verh%C3%BClltem_Altarbereich_mit_dem_Fastentuch.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:2014_Prowincja_Sjunik,_Krajobraz_widziany_z_drogi_M2_pomi%C4%99dzy_Goris_a_Szaki_(08).jpg",
     "provider": "Wikimedia Commons",
-    "category": "Draped Easter Crosses",
-    "width": 4782,
-    "height": 2954
+    "category": "Quality images of landscapes",
+    "width": 4590,
+    "height": 2585
   }
 }
