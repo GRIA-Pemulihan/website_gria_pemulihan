@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "timezone": "Asia/Makassar",
   "provider": "Wikimedia Commons",
-  "category": "Christian crosses with flowers",
+  "category": "Quality images of mountains",
   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Easter_cross_-_geograph.org.uk_-_7164325.jpg/1280px-Easter_cross_-_geograph.org.uk_-_7164325.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Easter cross - geograph.org.uk - 7164325.jpg",
-    "author": "Jeff Gogarty",
-    "license": "CC BY-SA 2.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Easter_cross_-_geograph.org.uk_-_7164325.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/20210619_Sylvensteinspeicher_02.jpg/1280px-20210619_Sylvensteinspeicher_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "20210619 Sylvensteinspeicher 02.jpg",
+    "author": "Flocci Nivis",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:20210619_Sylvensteinspeicher_02.jpg",
     "provider": "Wikimedia Commons",
-    "category": "Christian crosses with flowers",
-    "width": 1600,
-    "height": 1200
+    "category": "Quality images of mountains",
+    "width": 5420,
+    "height": 3618
   }
 }
