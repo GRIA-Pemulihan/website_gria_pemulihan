@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "timezone": "Asia/Makassar",
   "provider": "Wikimedia Commons",
-  "category": "Featured pictures of sunsets",
+  "category": "Quality images of landscapes",
   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Costa_Adeje_%28Tenerife%2C_Spain%29%2C_Playa_del_Veril_--_2026_--_5279.jpg/1280px-Costa_Adeje_%28Tenerife%2C_Spain%29%2C_Playa_del_Veril_--_2026_--_5279.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Costa Adeje (Tenerife, Spain), Playa del Veril -- 2026 -- 5279.jpg",
-    "author": "Dietmar Rabich",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/2016_Tbilisi%2C_Widoki_z_Twierdzy_Narikala_%2802%29.jpg/1280px-2016_Tbilisi%2C_Widoki_z_Twierdzy_Narikala_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "2016 Tbilisi, Widoki z Twierdzy Narikala (02).jpg",
+    "author": "Marcin Konsek",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Costa_Adeje_(Tenerife,_Spain),_Playa_del_Veril_--_2026_--_5279.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:2016_Tbilisi,_Widoki_z_Twierdzy_Narikala_(02).jpg",
     "provider": "Wikimedia Commons",
-    "category": "Featured pictures of sunsets",
-    "width": 7691,
-    "height": 5127
+    "category": "Quality images of landscapes",
+    "width": 5187,
+    "height": 3458
   }
 }
