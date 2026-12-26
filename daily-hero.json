@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "timezone": "Asia/Makassar",
   "provider": "Wikimedia Commons",
-  "category": "Quality images of sunsets",
+  "category": "Draped Easter Crosses",
   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Atardecer_en_Chascom%C3%BAs_3.jpg/1280px-Atardecer_en_Chascom%C3%BAs_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Atardecer en Chascomús 3.jpg",
-    "author": "Pinpa82",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Hofkirche_zu_unserer_Lieben_Frau_Neumarkt_Oberpfalz_144.jpg/1280px-Hofkirche_zu_unserer_Lieben_Frau_Neumarkt_Oberpfalz_144.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "Hofkirche zu unserer Lieben Frau Neumarkt Oberpfalz 144.jpg",
+    "author": "DALIBRI",
     "license": "CC BY-SA 4.0",
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Atardecer_en_Chascom%C3%BAs_3.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Hofkirche_zu_unserer_Lieben_Frau_Neumarkt_Oberpfalz_144.jpg",
     "provider": "Wikimedia Commons",
-    "category": "Quality images of sunsets",
-    "width": 3008,
-    "height": 2000
+    "category": "Draped Easter Crosses",
+    "width": 6000,
+    "height": 4000
   }
 }
