@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "timezone": "Asia/Makassar",
   "provider": "Wikimedia Commons",
-  "category": "Featured pictures of sunsets",
+  "category": "Quality images of landscapes",
   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Foggy_sunset_view_from_Moos_mountain%2C_Baden-W%C3%BCrttemberg%2C_Germany.jpg/1280px-Foggy_sunset_view_from_Moos_mountain%2C_Baden-W%C3%BCrttemberg%2C_Germany.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "Foggy sunset view from Moos mountain, Baden-Württemberg, Germany.jpg",
-    "author": "Thomas Heins from Friesenheim, Deutschland",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
-    "source_page": "https://commons.wikimedia.org/wiki/File:Foggy_sunset_view_from_Moos_mountain,_Baden-W%C3%BCrttemberg,_Germany.jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/2014_Gruzja%2C_Widoki_z_poci%C4%85gu_na_trasie_mi%C4%99dzy_Tbilisi_a_Kutaisi_%2805%29.jpg/1280px-2014_Gruzja%2C_Widoki_z_poci%C4%85gu_na_trasie_mi%C4%99dzy_Tbilisi_a_Kutaisi_%2805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "2014 Gruzja, Widoki z pociągu na trasie między Tbilisi a Kutaisi (05).jpg",
+    "author": "Marcin Konsek",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:2014_Gruzja,_Widoki_z_poci%C4%85gu_na_trasie_mi%C4%99dzy_Tbilisi_a_Kutaisi_(05).jpg",
     "provider": "Wikimedia Commons",
-    "category": "Featured pictures of sunsets",
-    "width": 6728,
-    "height": 4487
+    "category": "Quality images of landscapes",
+    "width": 4343,
+    "height": 2443
   }
 }
