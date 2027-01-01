@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "timezone": "Asia/Makassar",
   "provider": "Wikimedia Commons",
-  "category": "Quality images of landscapes",
+  "category": "Quality images of sunsets",
   "image": {
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/2014_Gruzja%2C_Widoki_z_poci%C4%85gu_na_trasie_mi%C4%99dzy_Tbilisi_a_Kutaisi_%2805%29.jpg/1280px-2014_Gruzja%2C_Widoki_z_poci%C4%85gu_na_trasie_mi%C4%99dzy_Tbilisi_a_Kutaisi_%2805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "title": "2014 Gruzja, Widoki z pociągu na trasie między Tbilisi a Kutaisi (05).jpg",
-    "author": "Marcin Konsek",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source_page": "https://commons.wikimedia.org/wiki/File:2014_Gruzja,_Widoki_z_poci%C4%85gu_na_trasie_mi%C4%99dzy_Tbilisi_a_Kutaisi_(05).jpg",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Atardece_en_el_campo.JPG/1280px-Atardece_en_el_campo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "title": "Atardece en el campo.JPG",
+    "author": "Ivan2010",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Atardece_en_el_campo.JPG",
     "provider": "Wikimedia Commons",
-    "category": "Quality images of landscapes",
-    "width": 4343,
-    "height": 2443
+    "category": "Quality images of sunsets",
+    "width": 3008,
+    "height": 2000
   }
 }
